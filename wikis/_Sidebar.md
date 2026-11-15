@@ -52,6 +52,7 @@
 - [[Feature Foundry Object Intelligence|PCX-045-feature-foundry-object-intelligence]]
 - [[Feature Foundry Source Hubs|PCX-046-feature-foundry-source-hubs]]
 - [[Favorite Artist Worlds Database|PCX-047-favorite-artist-worlds-database]]
+- [[Favorite Music Artists|Favorite-Music-Artists]]
 - [[Feature Foundry Project Brain Bridge|PCX-059-feature-foundry-project-brain-bridge]]
 - [[Feature Foundry Aesthetic Vault|PCX-063-feature-foundry-aesthetic-vault]]
 

@@ -418,6 +418,14 @@ Run one **v4.0.1 production round-trip qualification** against Feature Foundry v
 - Authority test: `tests/authority.test.ts`
 - Native dependencies: `src-tauri/Cargo.toml`
 
+## New owner-confirmed favorite musician, 2026-11-15 (separate from the five production worlds)
+
+**NiNi / Nini Music** is explicitly one of the owner's **favorite music artists**. Her identity and sources are recorded durably in the [Favorite Music Artists register](Favorite-Music-Artists) and the machine-readable [ProjectDump record](https://github.com/Herbertofury/ProjectDump/blob/main/project-constellation/research/favorite-music-artists.json). Official links: [website](https://ninimusic.me/), [media kit](https://ninimusic.me/media-kit-1), [owner-supplied TikTok](https://www.tiktok.com/@ninimusic.me), [Spotify](https://open.spotify.com/artist/4iggZUAEXfBeJH9DjKwccm). She is a Taiwanese musician combining traditional Chinese instruments with rock, metal and EDM.
+
+**Project routing:** NiNi's music is **MUST ADD in JetSetCraft's general soundtrack**, **NOT Cumbias**. The separately selected Cumbias song is **“chismosa” by Cain Culto & Jarina De Marco**. These are distinct musical-inclusion decisions, not a shared artist attribution.
+
+**Authority boundary:** This is a new confirmed *personal favorite musician* record, **not** a sixth world in the production Favorite Artist Worlds v4.0.1 dataset. The verified five-artist counts, world IDs, source JSON/SQLite hashes, and Feature Foundry runtime are unchanged. Promote to a full world only after explicit design and real tested migration, without replacing existing entries.
+
 ## Wiki maintenance
 
 Update this page when artist/world counts, stable IDs, provenance records, curation schema/version, production embedding, source hashes, promotion rules, native SQLite schema/runtime identity, integrity evidence, search/index behavior, or Feature Foundry promotion status changes. Preserve prior validated lineage and historical corrections rather than rewriting history.

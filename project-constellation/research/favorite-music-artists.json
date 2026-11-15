@@ -1,0 +1,47 @@
+{
+  "schema": "project-constellation.favorite-music-artists/1",
+  "curated_at_utc": "2026-11-15",
+  "coverage": "incremental_owner_confirmed_favorites_not_exhaustive",
+  "source_of_truth": "Herbertofury/ProjectDump",
+  "artist_count_in_this_registry": 1,
+  "artists": [
+    {
+      "id": "fav.music.nini-music",
+      "display_name": "NiNi / Nini Music",
+      "type": "musician",
+      "favorite_status": "OWNER_CONFIRMED",
+      "selected_by": "project owner",
+      "selected_date": "2026-11-15",
+      "identity": "Taiwanese musician blending ruan, liuqin, sanxian, and DaoYu electric lute with rock, metal and EDM",
+      "evidence": [
+        {
+          "type": "official_site",
+          "url": "https://ninimusic.me/"
+        },
+        {
+          "type": "official_media_kit",
+          "url": "https://ninimusic.me/media-kit-1"
+        },
+        {
+          "type": "owner_supplied_tiktok",
+          "url": "https://www.tiktok.com/@ninimusic.me"
+        },
+        {
+          "type": "spotify_artist",
+          "url": "https://open.spotify.com/artist/4iggZUAEXfBeJH9DjKwccm"
+        }
+      ],
+      "project_preferences": [
+        {
+          "project": "JetSetCraft",
+          "priority": "MUST_ADD_GENERAL_SOUNDTRACK_ARTIST",
+          "scope": "global; not Cumbias",
+          "reference": "https://github.com/Herbertofury/JetSetCraft/wiki/Music-Library"
+        }
+      ],
+      "feature_foundry_world_status": "FAVORITE_MUSICIAN_NOT_YET_PART_OF_FIVE_VERIFIED_ARTIST_WORLDS",
+      "notes": "Favorite musician selected explicitly by owner. Specific individual songs remain to audition/confirm; do not promote every catalogue track as owner-approved. Preserve all previously tracked artist worlds and favorite entries."
+    }
+  ],
+  "integration_policy": "Appenditive personal-preference record only; it does not alter Feature Foundry v4.0.1's five verified artist worlds or production database hashes. Requires explicit audited workbook/JSON migration to appear as an additional production world."
+}
